@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Open a manga page, hover over an image and translate it with Scanlation App.">
+  <title>Scanlation App — Welcome</title>
+  <link rel="icon" href="public/icons/logo.svg" type="image/svg+xml">
+  <style>
+    @font-face {
+      font-family: "Tilda Sans";
+      font-style: normal;
+      font-weight: 250 900;
+      font-display: swap;
+      src: url("https://static.tildacdn.com/fonts/tildasans/TildaSans-VF.woff2") format("woff2");
+    }
+    @font-face {
+      font-family: "Noto Color Emoji";
+      font-style: normal;
+      font-weight: 400;
+      src: url("docs/design/assets/noto-color-emoji.ttf") format("truetype");
+    }
+    :root {
+      font-family: "Tilda Sans", Arial, sans-serif;
+      color: #111111;
+      background: #ffffff;
+      font-synthesis: none;
+      color-scheme: light;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { -webkit-tap-highlight-color: transparent; }
+    a:focus-visible { outline: 3px solid #b42318; outline-offset: 5px; }
+    ::selection { color: #111111; background: #fce8e5; }
+    .welcome { min-height: 100vh; padding: 30px 24px 48px; }
+    .hero { max-width: 1160px; margin: 0 auto; text-align: center; }
+    h1, h2 { margin: 0; font-weight: 700; letter-spacing: -0.025em; }
+    h1 { font-size: 42px; line-height: 1.18; }
+    h2 { margin-top: 45px; font-size: 38px; line-height: 1.22; }
+    h2 a { color: #cf3c2f; text-decoration: none; }
+    .party { font-family: "Noto Color Emoji", sans-serif; font-style: normal; font-weight: 400; }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 230px;
+      min-height: 80px;
+      margin-top: 45px;
+      padding: 20px 34px;
+      border-radius: 20px;
+      background: #cf3c2f;
+      box-shadow: 0 10px 40px -2px rgb(0 11 48 / 30%);
+      color: #ffffff;
+      font-size: 24px;
+      font-weight: 500;
+      line-height: 1.2;
+      text-decoration: none;
+      transition: background-color 160ms ease, transform 160ms ease, box-shadow 160ms ease;
+    }
+    .cta:hover { background: #b93227; transform: translateY(-2px); }
+    .cta:active { transform: translateY(0); }
+    .demo { position: relative; max-width: 960px; margin: 45px auto 0; }
+    .demo img { display: block; width: 100%; height: auto; }
+    .demo-arrow {
+      position: absolute;
+      z-index: 1;
+      top: 0;
+      right: 1%;
+      width: 12%;
+      height: 32%;
+      overflow: visible;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <main class="welcome">
+    <section class="hero" aria-labelledby="installed-title">
+      <h1 id="installed-title"><span class="party">🎉</span> Congratulations! You have installed Scanlation App <span class="party">🎉</span></h1>
+      <h2><a href="https://mangadex.org/chapter/69ea2e15-687f-4e8f-aba8-ed210b496370/4">Open Spy x Family on MangaDex</a>, hover over the image and click on the "TRANSLATE" button</h2>
+      <a class="cta" href="https://mangadex.org/chapter/69ea2e15-687f-4e8f-aba8-ed210b496370/4">See It in Action</a>
+      <div class="demo">
+        <img src="docs/design/assets/mangadex-spy-family-translate.png" alt="Spy x Family on MangaDex with the Translate button highlighted over the double-page image">
+        <svg class="demo-arrow" viewBox="0 0 160 220" aria-hidden="true">
+          <defs>
+            <marker id="arrow-halo" markerWidth="11" markerHeight="11" refX="5.5" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 Z" fill="#ffffff"/></marker>
+            <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#b42318"/></marker>
+          </defs>
+          <path d="M135 210 C175 135 145 75 90 22" fill="none" stroke="#ffffff" stroke-width="24" stroke-linecap="round" marker-end="url(#arrow-halo)"/>
+          <path d="M135 210 C175 135 145 75 90 22" fill="none" stroke="#b42318" stroke-width="12" stroke-linecap="round" marker-end="url(#arrow)"/>
+        </svg>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
