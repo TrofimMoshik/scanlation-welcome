@@ -60,17 +60,27 @@
     .cta:hover { background: #b93227; transform: translateY(-2px); }
     .cta:active { transform: translateY(0); }
     .demo { max-width: 960px; margin: 45px auto 0; }
-    .demo img { display: block; width: 100%; height: auto; }
+    .manga-demo { position: relative; line-height: 0; }
+    .manga-demo img { display: block; width: 100%; height: auto; }
+    @media (max-width: 600px) {
+      .welcome { padding: 24px 16px 36px; }
+      h1 { font-size: 28px; white-space: normal; }
+      h2 { margin-top: 28px; font-size: 22px; }
+      .cta { min-height: 64px; margin-top: 30px; padding: 16px 28px; border-radius: 16px; font-size: 20px; }
+      .demo { margin-top: 32px; }
+    }
   </style>
 </head>
 <body>
   <main class="welcome">
     <section class="hero" aria-labelledby="installed-title">
       <h1 id="installed-title"><span class="party">🎉</span> Congratulations! You've successfully installed Scanlation App! <span class="party">🎉</span></h1>
-      <h2><a href="https://shonenjumpplus.com/episode/10834108156650001170">Open Jujutsu Kaisen on Shonen Jump+</a>, hover over a manga page, and click the TRANSLATE button to translate it into your language.</h2>
+      <h2><a href="https://shonenjumpplus.com/episode/10834108156650001170">Open any manga website</a>, hover over a manga page, and click the TRANSLATE button to translate it into your language.</h2>
       <a class="cta" href="https://shonenjumpplus.com/episode/10834108156650001170">See It in Action</a>
       <div class="demo">
-        <img src="docs/design/assets/jujutsu-kaisen-56-57-spread.png" alt="Full Japanese Jujutsu Kaisen spread, printed pages 56 and 57, with a contrasting Translate button and arrow">
+        <div class="manga-demo">
+          <img src="docs/design/assets/jujutsu-kaisen-56-57-spread.png" alt="Full clean Japanese Jujutsu Kaisen spread, printed pages 56 and 57">
+        </div>
       </div>
     </section>
   </main>
